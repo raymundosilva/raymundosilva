@@ -16,7 +16,7 @@ Uno **Ciência de Dados**, **Mercado Financeiro** e experiência em **TI** para 
 
 | Projeto | O que faz | Stack |
 |---|---|---|
-| [**StockMind**](https://github.com/raymundosilva/AnalistaB3) | Analisa ações com um LLM rodando localmente (LLaMA 3.2 via Ollama), sem APIs pagas e sem enviar dados para fora. | Python · Flask · Ollama |
+| [**StockMind**](https://github.com/raymundosilva/StockMind) | Analisa ações com um LLM rodando localmente (LLaMA 3.2 via Ollama), sem APIs pagas e sem enviar dados para fora. | Python · Flask · Ollama |
 | [**Previsão de Ações**](https://github.com/raymundosilva/app_acao) | App web que projeta o preço de ações da B3 por até 365 dias usando séries temporais. | Streamlit · Prophet · yfinance · Plotly |
 | [**Dashboard de E-commerce**](https://github.com/raymundosilva/e-commerce_streamlit) | Painel interativo de vendas com filtros por região, estado, cidade e período. | Streamlit · Pandas · Plotly |
 | [**Análise de Varejo**](https://github.com/raymundosilva/analise_dados) | Análise exploratória respondendo a perguntas de negócio sobre vendas por cidade, estado e segmento. | Python · Pandas · Jupyter |
