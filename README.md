@@ -44,4 +44,4 @@ Uno **Ciência de Dados**, **Mercado Financeiro** e experiência em **TI** para 
 ## 📫 Contato
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raimundo-nonato-ferreira-da-silva-a99453a3/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:rmatos320@gmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:raimundo.dev.win@outlook.com)
